@@ -6,9 +6,7 @@
 
 この研究の続きとして、現在は学習者の状態を推定する「AI先生」を開発しています → [My-research-space](https://github.com/anayamayuto/My-research-space)
 
-<!-- ポスター画像を追加したら、下の行の先頭と末尾の記号を消してください
 ![研究ポスター](docs/poster.png)
--->
 
 ## 研究の背景と目的
 
